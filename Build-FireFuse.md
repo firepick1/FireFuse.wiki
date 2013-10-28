@@ -8,6 +8,6 @@
 
 ### Build
 1. `gcc -Wall FireFuse.c $(pkg-config fuse --cflags --libs) -o firefuse` _compile the user mode driver_
-1. `g++ -Wall FireFuse.cpp $(pkg-config fuse --cflags --libs) -o firefuse` _compile the user mode driver_
+1. `g++ -Wall FirePick.cpp $(pkg-config fuse --cflags --libs) -o firefuse` _compile the user mode driver_
 1. `sudo fusermount -u /dev/firefuse` _unmount any existing firefuse_  
 1. `sydi ./firefuse /dev/firefuse` _mount user mode driver_
