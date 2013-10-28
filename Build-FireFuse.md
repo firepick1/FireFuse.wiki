@@ -17,4 +17,5 @@
 1. `sudo firefuse -o allow_other /dev/firefuse` _mount user mode driver_
 
 ### Start FireFuse on reboot
-1. `sudo cp mountfirefuse.sh /etc/init.d` _mounts /dev/firefuse on system start_
+1. `sudo cp mountfirefuse.sh /etc/init.d` _install reboot script to mount /dev/firefuse on system start_
+1, `sudo update-rc.d mountfirefuse.sh defaults` _make it active_
