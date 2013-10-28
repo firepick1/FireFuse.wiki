@@ -19,3 +19,6 @@ FireFuse is the [FUSE driver](http://en.wikipedia.org/wiki/Filesystem_in_Userspa
 1. `g++ -Wall FireFuse.cpp $(pkg-config fuse --cflags --libs) -o firefuse` _compile the user mode driver_
 1. `fusermount -u /tmp/firefuse` _unmount any existing firefuse_  
 1. `./firefuse /tmp/firefuse` _mount user mode driver_
+
+### See Also
+* [FirePiCam](../FirePiCam/wiki)
