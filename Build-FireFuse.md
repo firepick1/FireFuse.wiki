@@ -1,9 +1,9 @@
 ### Prerequisites
+1. [Build and install FirePiCam](../../FirePiCam/wiki)
 1. `sudo apt-get install libfuse-dev` _install FUSE development package_
 1. `sudo mkdir /dev/firefuse` _the real directory on top of which we mount the FUSE directory_
 1. As superuser (_sudo_), edit **/etc/fuse.conf** and make sure there is an uncommented line
 `user_allow_other`
-1. [Build and install FirePiCam](../../FirePiCam/wiki)
 
 ### Build
 1. `sudo fusermount -u /dev/firefuse` _unmount any existing firefuse_  
