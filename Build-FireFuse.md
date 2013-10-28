@@ -15,3 +15,6 @@
 1. ` rm -rf CMakeFiles CMakeFiles.txt; cmake .` _create makefiles_
 1. `sudo make install` _build and install firefuse_
 1. `sudo firefuse -o allow_other /dev/firefuse` _mount user mode driver_
+
+### Start FireFuse on reboot
+1. `sudo cp mountfirefuse.sh /etc/init.d` _mounts /dev/firefuse on system start_
