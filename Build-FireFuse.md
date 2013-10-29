@@ -9,7 +9,7 @@
 ### Remove previous build (if necessary)
 1. `sudo fusermount -u /dev/firefuse` _unmount any existing firefuse_  
 1. `cd ~/FireFuse/`
-1. `rm -rf CMakeFiles CMakeFiles.txt` 
+1. `rm -rf CMakeFiles CMakeFiles.txt` _remove generated make files_
 
 ### Build
 1. `cd ~/FireFuse/`
