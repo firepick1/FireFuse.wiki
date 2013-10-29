@@ -22,3 +22,5 @@
 The following will launch firefuse automatically on reboot:
 
 1. `sudo ./postinst` _make it active_
+1. `sudo reboot`
+1. `cat /dev/firefuse/status` _test it!_
