@@ -6,17 +6,17 @@
 1. `git clone https://github.com/firepick1/FireFuse`
 1. `sudo cp firefuse.conf /etc/ld.so.conf.d/; sudo ldconfig` _allow /usr/local/lib linkage_
 
-#### Remove previous build (if necessary)
+#### Build
+1. `cd ~/FireFuse/`
+1. `sudo make install` _build and install firefuse_
+1. `sudo mkdir /dev/firefuse` _create firefuse placeholder for user file system_
+1. `sudo firefuse -o allow_other /dev/firefuse` _mount user mode driver_
+1. `cat /dev/firefuse/status` _test it!_
+
+#### Before rebuild
 1. `sudo fusermount -u /dev/firefuse` _unmount any existing firefuse_  
 1. `cd ~/FireFuse/`
 1. `rm -rf CMakeFiles CMakeFiles.txt` _remove generated make files_
-
-#### Build
-1. `cd ~/FireFuse/`
-1. `sudo mkdir /dev/firefuse` _create firefuse placeholder for user file system_
-1. `sudo make install` _build and install firefuse_
-1. `sudo firefuse -o allow_other /dev/firefuse` _mount user mode driver_
-1. `cat /dev/firefuse/status` _test it!_
 
 #### Install FireFuse 
 1. `sudo ./postinst` _launch FireFuse on reboot_
