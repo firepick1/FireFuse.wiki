@@ -7,7 +7,7 @@ FireFuse is the [FUSE driver](http://en.wikipedia.org/wiki/Filesystem_in_Userspa
 
 
 * firefuse/[[status]] - JSON with FirePick status
-* firefuse/[[pnpcam.jpg]] - current frame of head camera
+* [[/dev/firefuse/cam.jpg]] - current frame of head camera
 
 ### See Also
 * [[Build FireFuse]]
