@@ -5,11 +5,14 @@
 ### Function
 FireFuse is the [FUSE driver](http://en.wikipedia.org/wiki/Filesystem_in_Userspace) for all FirePick machines. FireFuse maps all hardware input/output functions for FirePick to individual files in the _firefuse_ virtual file system. For example, the current camera view of the FirePick camera is presented as _firefuse/pnpcam.jpg_. Presenting the camera output this way simplifies and generalizes access to the camera, since "it's just a file."
 
-* /dev/firefuse/[[status]] - JSON with FirePick status
-* /dev/firefuse/[[cam.jpg]] - current frame of head camera
-* /dev/firefuse/pid.tid - process and thread id's
-* /dev/firefuse/result - status results (count.last)
-* /dev/firefuse/seconds - time alive
+#### /dev/firefuse readable files
+<table>
+<tr><th>[[status]]</th><td>JSON with FirePick status</td></tr>
+<tr><th>[[cam.jpg]]</th><td>current image from pnp head camera</td></tr>
+<tr><th>pid.tid</th><td>process and thread id's</td></tr>
+<tr><th>result</th><td>status results (count.last)</td></tr>
+<tr><th>seconds</th><td>time alive</td></tr>
+</table>
 
 ### See Also
 * [[Build FireFuse]]
