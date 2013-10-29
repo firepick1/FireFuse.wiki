@@ -16,6 +16,7 @@
 1. `sudo make install` _build and install firefuse_
 1. `sudo firefuse -o allow_other /dev/firefuse` _mount user mode driver_
 
-### Start FireFuse on reboot
+### Install FireFuse 
+The following will launch firefuse automatically on reboot:
 1. `sudo cp mountfirefuse.sh /etc/init.d` _install reboot script to mount /dev/firefuse on system start_
-1, `sudo update-rc.d mountfirefuse.sh defaults` _make it active_
+1, `sudo ./postinst` _make it active_
