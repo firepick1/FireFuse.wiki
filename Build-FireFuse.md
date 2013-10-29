@@ -19,8 +19,11 @@
 1. `cat /dev/firefuse/status` _test it!_
 
 #### Install FireFuse 
-The following will launch firefuse automatically on reboot:
-
-1. `sudo ./postinst` _make it active_
+1. `sudo ./postinst` _launch FireFuse on reboot_
 1. `sudo reboot`
 1. `cat /dev/firefuse/status` _test it!_
+
+#### Uninstall FireFuse
+1. `sudo ./postrm purge` _do not launch FireFuse on reboot_
+1. `sudo reboot`
+1. `cat /dev/firefuse/status` _should fail_
