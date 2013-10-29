@@ -18,5 +18,6 @@
 
 ### Install FireFuse 
 The following will launch firefuse automatically on reboot:
+
 1. `sudo cp mountfirefuse.sh /etc/init.d` _install reboot script to mount /dev/firefuse on system start_
 1, `sudo ./postinst` _make it active_
