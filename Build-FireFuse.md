@@ -1,5 +1,10 @@
 #### Prerequisites
 1. [Build and install FirePiCam](../../FirePiCam/wiki)
+1. `sudo mkdir /opt/node; cd $_` _a happy home for Nodejs_
+1. `sudo wget http://nodejs.org/dist/v0.10.21/node-v0.10.21-linux-arm-pi.tar.gz` _there may be a newer version_
+1. `sudo tar xvzf node-*-linux-arm-pi.tar.gz` _explode_
+1. `sudo mv node*/* .` _simplify path_
+1. `sudo ex -s -c 'g/PATH/s/"$/:\/opt\/node\/bin"/' -c wq /etc/profile" _add node to PATH_ 
 1. `sudo apt-get install libfuse-dev` _install FUSE development package_
 1. `sudo ex -s -c "g/#user_allow_other/s/#//" -c wq /etc/fuse.conf` _configure FUSE to allow user mounts_j
 1. `cd ~` _home directory_
