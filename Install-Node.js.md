@@ -1,4 +1,4 @@
-#### Until apt-get catches up, you need to do this:
+#### Until apt-get catches up, you need to do this on the Raspberry Pi:
 1. `sudo mkdir /opt/node; cd $_` _a happy home for Nodejs_
 1. `sudo wget http://nodejs.org/dist/v0.10.21/node-v0.10.21-linux-arm-pi.tar.gz` _there may be a newer version_
 1. `sudo tar xvzf node-*-linux-arm-pi.tar.gz` _explode_
