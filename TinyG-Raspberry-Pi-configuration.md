@@ -12,7 +12,6 @@
 * `$ytm=380` y travel maximum for 625mm gantry 
 * `$yjm=2000000000` y jerk maximum
 * `$yjh=20000000000` y jerk maximum (homing)
-* `$yjd=1` y junction deviation
 * `$2tr=30` motor 2 travel per revolution for [GT2 15-tooth pulley](../../FirePick/wiki/DG15)
 
 ### Z-axis (tray feeder) on Motor 3
