@@ -1,4 +1,5 @@
-[<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Prototype-Status.png">](status)
+[<img src="../../FirePick/wiki/status.png">](status)
+https://github.com/firepick1/FirePick/wiki/prototype.png
 
 ### FireFuse - Linux userspace driver for [FirePick](../../FirePick/wiki)
 FireFuse is the [FUSE driver](http://en.wikipedia.org/wiki/Filesystem_in_Userspace) for all FirePick machines. FireFuse maps all hardware input/output functions for FirePick to individual files in the _/dev/firefuse_ virtual file system. For example, the current camera view of the FirePick camera is presented as _/dev/firefuse/cam.jpg_. Presenting the camera output this way simplifies and generalizes access to the camera, since "it's just a file."
