@@ -1,4 +1,4 @@
-[<img src="../../FirePick/wiki/status.png">](status)
+[<img src="../../FirePick/wiki/prototype.png">](status)
 https://github.com/firepick1/FirePick/wiki/prototype.png
 
 ### FireFuse - Linux userspace driver for [FirePick](../../FirePick/wiki)
