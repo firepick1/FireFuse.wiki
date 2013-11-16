@@ -8,10 +8,11 @@
 * `$ysn=3` y minimum limit+homing
 * `$ysv=3000` y search velocity
 * `$yfr=3000` y feed rate maximum
-* `$yvm=60000` y maximum velocity (mm/min)
+* `$yvm=40000` y maximum velocity (mm/min)
 * `$ytm=400` y travel maximum for 625mm gantry 
-* `$yjm=2000000000` y jerk maximum
-* `$yjh=20000000000` y jerk maximum (homing)
+* `$ylv=1000` y latch velocity
+* `$yjm=10000000000` y jerk maximum
+* `$yjh=10000000000` y jerk maximum (homing)
 * `$2tr=30` motor 2 travel per revolution for [GT2 15-tooth pulley](../../FirePick/wiki/DG15)
 
 ### Z-axis (tray feeder) on Motor 3
