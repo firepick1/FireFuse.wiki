@@ -6,6 +6,9 @@
 
 ### Y-axis (gantry) on Motor 2
 * `$ysn=3` y minimum limit+homing
+* `$yjm=20000000000` y jerk maximum
+* `$yjh=20000000000` y jerk maximum (homing)
+* `$2tr=30` motor 2 travel per revolution for [GT2 15-tooth pulley](../../FirePick/wiki/DG15)
 
 ### Z-axis (tray feeder) on Motor 3
 * `$zsn=3` z minimum limit+homing
