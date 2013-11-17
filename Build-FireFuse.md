@@ -17,7 +17,7 @@
 #### Before rebuild
 1. `sudo fusermount -u /dev/firefuse` _unmount any existing firefuse_  
 1. `cd ~/FireFuse/`
-1. `rm -rf CMakeFiles CMakeFiles.txt` _remove generated make files_
+1. `sudo rm -rf CMakeFiles CMakeFiles.txt` _remove generated make files_
 
 #### Install FireFuse 
 1. `sudo ./postinst` _launch FireFuse on reboot_
