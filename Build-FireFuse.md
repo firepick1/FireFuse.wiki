@@ -6,9 +6,9 @@
 1. `cd ~` _home directory_
 1. `git clone https://github.com/firepick1/FireFuse`
 1. `sudo cp firefuse.conf /etc/ld.so.conf.d/; sudo ldconfig` _allow /usr/local/lib linkage_
-1. `cd ~/FireFuse/`
 
 #### Build
+1. `cd ~/FireFuse/`
 1. `sudo ./build` 
 1. `cat /dev/firefuse/status` _test it!_
 
