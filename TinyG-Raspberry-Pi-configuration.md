@@ -12,7 +12,7 @@
 * `$ytm=400` y travel maximum for 625mm gantry 
 * `$ylv=1000` y latch velocity
 * `$yjm=10000000000` y jerk maximum controls acceleration during unconstrained motion
-* `$yjh=60000000000` y jerk maximum controls deceleration when hitting limit stop
+* `$yjh=40000000000` y jerk homing maximum. Too much and motor slips. Too little and head crashes too hard
 * `$2tr=30` motor 2 travel per revolution for [GT2 15-tooth pulley](../../FirePick/wiki/DG15)
 
 ### Z-axis (tray feeder) on Motor 3
