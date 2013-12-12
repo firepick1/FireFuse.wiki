@@ -3,6 +3,10 @@
 * `$ec=1` expand LF to CRLF on TX
 * `$tv=1` text verbosity = verbose
 * `$ee=1` echo on
+* `$1pm=1` power management motor 1
+* `$2pm=2` power management motor 2
+* `$3pm=3` power management motor 3
+* `$4pm=4` power management motor 4
 
 ### Y-axis (gantry) on Motor 2
 * `$ysn=3` y minimum limit+homing
