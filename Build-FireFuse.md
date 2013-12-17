@@ -19,7 +19,7 @@
 1. `sudo reboot`
 1. `cat /dev/firefuse/status` _test it!_
 
-#### Uninstall FireFuse
+#### Uninstall FireFuse - *Only if you would like to rebuild to a newer version
 1. `sudo ./postrm purge` _do not launch FireFuse on reboot_
 1. `sudo reboot`
 1. `cat /dev/firefuse/status` _should fail_
