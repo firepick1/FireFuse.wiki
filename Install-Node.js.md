@@ -6,4 +6,4 @@
 1. `sudo mv node*/* .` _simplify path_
 1. `sudo ex -s -c 'g/PATH/s/"$/:\/opt\/node\/bin"/' -c wq /etc/profile` _add node to $PATH_ 
 1. `source /etc/profile` _reset $PATH_
-1. `node --version` _test_
+1. `node --version` should read _v0.10.22_
