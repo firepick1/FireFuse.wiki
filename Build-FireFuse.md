@@ -9,7 +9,6 @@
 1. `sudo cp firefuse.conf /etc/ld.so.conf.d/; sudo ldconfig` _allow /usr/local/lib linkage_
 
 #### Build
-1. `cd ~/FireFuse/`
 1. `sudo ./build` 
 1. `cat /dev/firefuse/status` _test it!_
 
