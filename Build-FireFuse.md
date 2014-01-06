@@ -2,7 +2,9 @@
 1. [Build and install FirePiCam](../../FirePiCam/wiki)
 1. [[Install Node.js]]
 1. `cd ~` _home directory_
+1. `sudo apt-get update` _get latest information about packages_
 1. `sudo apt-get install libfuse-dev` _install FUSE development package_
+1. `sudo apt-get install libboost1.50-all` _install C++ BOOST libraries_
 1. `sudo ex -s -c "g/#user_allow_other/s/#//" -c wq /etc/fuse.conf` _configure FUSE to allow user mounts_j
 1. `git clone git://github.com/firepick1/FireFuse`
 1. `cd FireFuse` _FireFuse directory_
