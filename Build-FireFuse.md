@@ -1,5 +1,5 @@
 #### Prerequisites
-1. [Build and install FirePiCam](../../FirePiCam/wiki)
+1. [Build FirePiCam](../../FirePiCam/wiki/Build-FirePiCam)
 1. [[Install Node.js]]
 1. `cd ~` _home directory_
 1. `sudo apt-get update` _get latest information about packages_
