@@ -6,7 +6,7 @@
 1. `sudo reboot` _
 1. `cat /dev/firefuse/status` _test it!_
 
-#### UNUSUAL: Uninstall FireFuse 
+#### RARE-USE-CASE: Uninstall FireFuse 
 You only need this if you would like to build a radically different FireFuse.
 
 1. `sudo ./postrm purge` _do not launch FireFuse on reboot_
