@@ -8,6 +8,7 @@
 
 #### Uninstall FireFuse - 
 You only need this if you would like to build a radically different FireFuse.
+
 1. `sudo ./postrm purge` _do not launch FireFuse on reboot_
 1. `sudo reboot`
 1. `cat /dev/firefuse/status` _should fail_
