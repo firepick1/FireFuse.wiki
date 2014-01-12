@@ -3,7 +3,7 @@
 1. `git clone git://github.com/firepick1/FireFuse ~/FireFuse`
 1. `cd ~/FireFuse` _FireFuse directory_
 1. `sudo ./build` _build FireFuse_
-1. `sudo reboot` _to mount FireFuse on reboot as /dev/firefuse_
+1. `sudo reboot` _mount FireFuse on reboot as /dev/firefuse_
 1. `cat /dev/firefuse/status` _test it!_
 
 #### RARE-USE-CASE: Uninstall FireFuse 
