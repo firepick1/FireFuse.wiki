@@ -6,6 +6,11 @@
 1. `sudo reboot` _mount FireFuse on reboot as /dev/firefuse_
 1. `cat /dev/firefuse/status` _test it!_
 
+#### Test New Version
+1. `sudo fusermount -u /dev/firefuse`
+1. `sudo target/firefuse -o allow_other /dev/firefuse`
+1. `cat /dev/firefuse/status` _test it!_
+
 #### RARE-USE-CASE: Uninstall FireFuse 
 You only need this if you would like to build a radically different FireFuse.
 
