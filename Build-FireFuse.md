@@ -8,7 +8,7 @@
 
 #### Test New Version
 1. `sudo fusermount -u /dev/firefuse`
-1. `sudo target/firefuse -o allow_other /dev/firefuse`
+1. `sudo firefuse -o allow_other /dev/firefuse`
 1. `cat /dev/firefuse/status` _test it!_
 
 #### RARE-USE-CASE: Uninstall FireFuse 
