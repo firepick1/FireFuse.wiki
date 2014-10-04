@@ -39,6 +39,9 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 * `/var/firefuse/raspistill.PID` contains the process ID of Raspistill, which runs in the background
 * `/var/log/firefuse.log` is the debug log for firefuse (see section below for details).
 
+### Building
+* When building, make sure to stop node.js and close any Samba windows on client PCs.  These will cause the build to fail, as it needs to unmount the fuse system.
+
 ### Debugging
 FireFUSE will log debug info to: 
 `/var/log/firefuse.log`
