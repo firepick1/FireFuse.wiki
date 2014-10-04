@@ -120,9 +120,34 @@ so all sync has to do is pthread_yield() until the image is fresh.
 then there might be a bug in FireFUSE where it is not yielding until fresh
 
 
-#### Queues
+### Queues
 NOTE: Queues are currently LIFOs.
 
 There are multiple queues all over, at least the ones you mentioned, but others for all the various things running around the system.  for example camera->monitor queue, etc.
 
 it's a bit mind-bendy, yes. for example, monitor doesn't always show the camera, sometimes it shows firesight output.  that's why it has it's own queue.  and when you are writing to camera.jpg, it ALSO needs a queue because the write takes multiple write calls (you'll see that in the log).  without a queue you get pieces of image and that's bad.
+
+#### LIFOCache
+* `T 	peek ()`
+* `T 	get ()`
+* `T 	get_sync (int msTimeout=0)`
+* `void 	post (T value)`
+* `bool 	isFresh ()`
+* `long 	getWriteCount ()`
+* `long 	getReadCount ()`
+
+#### SmartPointer
+* `SmartPointer (T *aPtr, size_t count=0, int flags=ALLOCATE, size_t blockSize=1, char blockPad=0)`
+* `SmartPointer (const SmartPointer &that)
+* `SmartPointer & 	operator= (SmartPointer that)`
+* `T * 	data () const`
+* `int 	getReferences ()`
+* `T & 	operator* ()`
+* `const T & 	operator* () const`
+* `T * 	operator-> ()`
+* `const T * 	operator-> () const`
+* ` 	operator T * () const`
+* `size_t 	size () const`
+* `void 	setSize (size_t value)`
+* `size_t 	allocated_size () const `
+
