@@ -6,6 +6,7 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 * API Reference http://fuse.sourceforge.net/doxygen/index.html
 * http://www.cs.hmc.edu/~geoff/classes/hmc.cs135.201001/homework/fuse/fuse_doc.html
 * doxygen: fuse_file_info struct: http://fuse.sourceforge.net/doxygen/structfuse__file__info.html
+* Good FUSE examples: SSHFS (C with few comments), YoutubeFS (python), dedupfs, GlusterFS
 
 ### Important Directories and Files, Specific to FireFUSE
 * `/dev/firefuse/config.json`
