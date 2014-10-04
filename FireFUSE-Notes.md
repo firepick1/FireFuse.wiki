@@ -8,7 +8,7 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 * doxygen: fuse_file_info struct: http://fuse.sourceforge.net/doxygen/structfuse__file__info.html
 * Good FUSE examples: SSHFS (C with few comments), YoutubeFS (python), dedupfs, GlusterFS
 
-### FUSE Error Enums
+### Errors used by FUSE and other important POSIX file/process functions:
 * ENOSYS: Function not implemented errno.EROFS: Read-only file system
 * EPERM: Operation not permitted
 * EACCES: Permission denied
