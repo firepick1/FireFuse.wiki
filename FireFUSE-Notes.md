@@ -2,9 +2,9 @@
 This page is really just a collection of notes on the internals of FUSE and FireFUSE, that I started for my own purposes, that others may one day find useful.
 
 ### Links
-FUSE homepage http://fuse.sourceforge.net/
-API Reference http://fuse.sourceforge.net/doxygen/index.html
-doxygen: fuse_file_info struct: http://fuse.sourceforge.net/doxygen/structfuse__file__info.html
+* FUSE homepage http://fuse.sourceforge.net/
+* API Reference http://fuse.sourceforge.net/doxygen/index.html
+* doxygen: fuse_file_info struct: http://fuse.sourceforge.net/doxygen/structfuse__file__info.html
 
 ### Debugging
 FireFUSE will log debug info to: 
