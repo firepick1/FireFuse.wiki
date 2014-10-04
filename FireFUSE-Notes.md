@@ -18,6 +18,8 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 * ENOTDIR: Not a directory
 * EISDIR: Is a directory
 * ENOTEMPTY: Directory not empty
+* ESRCH: No process or process group can be found corresponding to that specified by pid.
+* EINVAL: The value of the sig argument is an invalid or unsupported signal number. 
 
 ### Important Directories and Files, Specific to FireFUSE
 * `/dev/firefuse/config.json`
