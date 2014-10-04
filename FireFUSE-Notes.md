@@ -16,7 +16,7 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 * `/dev/firefuse/status`
 * `/var/firefuse/config.json` is the main config file for FireFUSE, FireREST, etc..
 * `/var/firefuse/raspistill.PID` contains the process ID of Raspistill, which runs in the background
-
+* `/var/log/firefuse.log` is the debug log for firefuse (see section below for details).
 
 ### Debugging
 FireFUSE will log debug info to: 
