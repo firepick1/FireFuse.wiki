@@ -8,6 +8,13 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 * doxygen: fuse_file_info struct: http://fuse.sourceforge.net/doxygen/structfuse__file__info.html
 * Good FUSE examples: SSHFS (C with few comments), YoutubeFS (python), dedupfs, GlusterFS
 
+### Useful commands while running, maintaining, and troubleshooting FireFUSE:
+* `fire/config -d` stops fuse and restarts it
+* `ps -ef | grep node` (show all node processes
+* `sudo fusermount -u /dev/firefuse`
+* `ls -l /dev/firefuse`
+* `fire/web -k`
+
 ### Errors used by FUSE and other important POSIX file/process functions:
 * ENOSYS: Function not implemented errno.EROFS: Read-only file system
 * EPERM: Operation not permitted
