@@ -66,3 +66,55 @@ Excerpted from: [https://github.com/firepick1/FireSight/blob/master/FireLog.h](h
 `#define FIRELOG_DEBUG 3`
 
 `#define FIRELOG_TRACE 4`
+
+### Background and foreground threads (Notes from Karl)
+ok. here's what's going on. there are multiple threads running at the same time.
+
+background thread and foreground thread
+
+the foreground handles FUSE file access
+
+this means that if the foreground thread blocks on ANYTHING, the whole FUSE freezes
+
+for GCODE stuff, the foreground puts the GCODE into a queue for the background thread to send on to Marlin.
+
+That way the background thread can block on Marlin while the foreground thread serves FUSE requests
+
+with raspistill being another process, there's even more things going on
+
+you saw the signal, but the return is not immediate (FireFUSE sends the KILL signal to raspistill.  Then raspistill does something indeterminate but FireFUSE has moved on after having sent the signal and no longer cares)
+
+what happens is that raspistill writes to a file
+
+amusingly, that file is...in FireFUSE
+
+you'll see that in cv.cpp
+
+raspistill opens the file, which means that FireFUSE cve_open gets called
+
+then cve_write several times
+
+then cve_release
+
+so now there are two things happening:
+
+1) the triggering request to camera.jpg is STILL waiting
+2) FireFUSE has to simultaneously accept raspistill's data write to the shared queue.
+
+it's very non-sequential and multi-threaded, which is a PIA
+
+once #2 is complete, #1 can unblock and return the queued image to the end user
+
+oh. the one difference between sync and non-sync is the FireFUSE queue
+
+the FireFUSE queue on a non-sync call will always succeed immediately because it just returns the latest thing in the queue.
+
+that is VERY fast and satisfies most clients EXCEPT for folks who need the real latest image.
+
+Sync has to wait for the queue to refresh after raspistill has written the file
+
+queues know if they have fresh or stale data.
+
+so all sync has to do is pthread_yield() until the image is fresh. 
+
+then there might be a bug in FireFUSE where it is not yielding until fresh
