@@ -1,11 +1,22 @@
 ### Context
 This page is really just a collection of notes on the internals of FUSE and FireFUSE, that I started for my own purposes, that others may one day find useful.
 
-### Links
+### Links About FUSE in General
 * FUSE homepage http://fuse.sourceforge.net/
 * API Reference http://fuse.sourceforge.net/doxygen/index.html
 * http://www.cs.hmc.edu/~geoff/classes/hmc.cs135.201001/homework/fuse/fuse_doc.html
 * doxygen: fuse_file_info struct: http://fuse.sourceforge.net/doxygen/structfuse__file__info.html
+
+### Important Directories and Files, Specific to FireFUSE
+* `/dev/firefuse/config.json`
+* `/dev/firefuse/echo`
+* `/dev/firefuse/firelog`
+* `/dev/firefuse/firestep`
+* `/dev/firefuse/holes`
+* `/dev/firefuse/status`
+* `/var/firefuse/config.json` is the main config file for FireFUSE, FireREST, etc..
+* `/var/firefuse/raspistill.PID` contains the process ID of Raspistill, which runs in the background
+
 
 ### Debugging
 FireFUSE will log debug info to: 
