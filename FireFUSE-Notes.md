@@ -138,7 +138,7 @@ it's a bit mind-bendy, yes. for example, monitor doesn't always show the camera,
 
 #### SmartPointer
 * `SmartPointer (T *aPtr, size_t count=0, int flags=ALLOCATE, size_t blockSize=1, char blockPad=0)`
-* `SmartPointer (const SmartPointer &that)
+* `SmartPointer (const SmartPointer &that)`
 * `SmartPointer & 	operator= (SmartPointer that)`
 * `T * 	data () const`
 * `int 	getReferences ()`
