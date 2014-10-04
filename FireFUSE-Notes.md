@@ -4,6 +4,8 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 ### Links
 * FUSE homepage http://fuse.sourceforge.net/
 * API Reference http://fuse.sourceforge.net/doxygen/index.html
+* How FUSE works (lib level): http://cinwell.wordpress.com/2012/02/07/how-fuse-works-lib-level/
+* How FUSE works (kernel level): http://cinwell.wordpress.com/2012/02/07/how-fuse-works-kernel-level/
 * doxygen: fuse_file_info struct: http://fuse.sourceforge.net/doxygen/structfuse__file__info.html
 
 ### Debugging
