@@ -13,7 +13,14 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 * `ps -ef | grep node` (show all node processes
 * `sudo fusermount -u /dev/firefuse`
 * `ls -l /dev/firefuse`
-* `fire/web -k`
+* `fire/web -s` Launch FireREST webserver in background for current user
+* `fire/web -r` Restart FireREST webserver
+* `fire/web -k` Kill FireREST webserver
+* `fire/log -c` Continuously copy log entries to console (CTRL-C to quit)
+* `fire/log -t` Log at TRACE level and show fully detailed information about FireFUSE activity
+* `fire/log -d` Log at DEBUG level and show some detailed information about FireFUSE activity
+* `fire/log -i` Log at INFO level (default):
+* `fire/log -h` Show help for fire/log
 
 ### Errors used by FUSE and other important POSIX file/process functions:
 * ENOSYS: Function not implemented errno.EROFS: Read-only file system
