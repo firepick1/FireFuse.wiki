@@ -122,6 +122,8 @@ so all sync has to do is pthread_yield() until the image is fresh.
 
 then there might be a bug in FireFUSE where it is not yielding until fresh
 
+so sync is basically implemented by clearing the queues of all fresh data and sending KILL to raspistill. 
+That way, the next image in will be taken as the fresh one.  By fresh I don't mean latest. By fresh I mean "nobody looked at it yet".  It could be fresh and a week old if nobody looked at it. Basically we clean the shelf of old stuff and wait for the new
 
 ### Queues
 NOTE: Queues are currently LIFOs.
@@ -151,7 +153,7 @@ Instances:
 * `CVE: LIFOCache<SmartPointer<char> > src_process_fire`
 * `CVE: LIFOCache<SmartPointer<char> > src_firesight_json`
 * `CVE: LIFOCache<SmartPointer<char> > src_properties_json`
-* `CVE: LIFOCache<SmartPointer<char> > src_camera_jpg`
+* `CameraNode: LIFOCache<SmartPointer<char> > src_camera_jpg`
 * `CameraNode: LIFOCache<Mat> src_camera_mat_gray`
 * `CameraNode: LIFOCache<Mat> src_camera_mat_bgr`
 * `CameraNode: LIFOCache<SmartPointer<char> > src_monitor_jpg`
