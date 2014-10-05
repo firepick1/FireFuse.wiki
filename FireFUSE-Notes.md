@@ -127,14 +127,32 @@ There are multiple queues all over, at least the ones you mentioned, but others 
 
 it's a bit mind-bendy, yes. for example, monitor doesn't always show the camera, sometimes it shows firesight output.  that's why it has it's own queue.  and when you are writing to camera.jpg, it ALSO needs a queue because the write takes multiple write calls (you'll see that in the log).  without a queue you get pieces of image and that's bad.
 
+the smartptrs are in the queues but are not the queues. each q element is a smartptr
+
 #### LIFOCache
 * `T 	peek ()`
-* `T 	get ()`
-* `T 	get_sync (int msTimeout=0)`
+* `T 	get ()` This is called when a non-syncing file is read.
+* `T 	get_sync (int msTimeout=0)` This is called when a file in /sync/ is read.  
 * `void 	post (T value)`
 * `bool 	isFresh ()`
-* `long 	getWriteCount ()`
+* `long 	getWriteCount ()` writeCount gets incremented every time that 
 * `long 	getReadCount ()`
+* `private: T values[2];`
+* `private: syncCount` Incremented every time get_sync() is called, and decremented every time post() is called.
+
+NOTE: Semaphore gets posted if syncCount gets decremented by post().
+
+Instances:
+* `CVE: LIFOCache<SmartPointer<char> > src_saved_png`
+* `CVE: LIFOCache<SmartPointer<char> > src_save_fire`
+* `CVE: LIFOCache<SmartPointer<char> > src_process_fire`
+* `CVE: LIFOCache<SmartPointer<char> > src_firesight_json`
+* `CVE: LIFOCache<SmartPointer<char> > src_properties_json`
+* `CVE: LIFOCache<SmartPointer<char> > src_camera_jpg
+* `CameraNode: LIFOCache<Mat> src_camera_mat_gray`
+* `CameraNode: LIFOCache<Mat> src_camera_mat_bgr`
+* `CameraNode: LIFOCache<SmartPointer<char> > src_monitor_jpg`
+* `CameraNode: LIFOCache<SmartPointer<char> > src_output_jpg`
 
 #### SmartPointer
 * `SmartPointer (T *aPtr, size_t count=0, int flags=ALLOCATE, size_t blockSize=1, char blockPad=0)`
