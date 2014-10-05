@@ -20,7 +20,10 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 * `fire/log -t` Log at TRACE level and show fully detailed information about FireFUSE activity
 * `fire/log -d` Log at DEBUG level and show some detailed information about FireFUSE activity
 * `fire/log -i` Log at INFO level (default):
-* `fire/log -h` Show help for fire/log
+* `fire/config -d` Apply default configuration file
+* `fire/config -D myconfig.json` Set default configuration file
+* `fire/config -e examples/400x400.json` Edit current configuration file to use 400x400 camera
+* `fire/config custom/myconfig.json` Apply custom configuration file
 
 ### Errors used by FUSE and other important POSIX file/process functions:
 * ENOSYS: Function not implemented errno.EROFS: Read-only file system
@@ -148,7 +151,7 @@ Instances:
 * `CVE: LIFOCache<SmartPointer<char> > src_process_fire`
 * `CVE: LIFOCache<SmartPointer<char> > src_firesight_json`
 * `CVE: LIFOCache<SmartPointer<char> > src_properties_json`
-* `CVE: LIFOCache<SmartPointer<char> > src_camera_jpg
+* `CVE: LIFOCache<SmartPointer<char> > src_camera_jpg`
 * `CameraNode: LIFOCache<Mat> src_camera_mat_gray`
 * `CameraNode: LIFOCache<Mat> src_camera_mat_bgr`
 * `CameraNode: LIFOCache<SmartPointer<char> > src_monitor_jpg`
