@@ -16,6 +16,7 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 * `sudo kill -9  pid-of-raspistill`
 * `sudo nano /var/log/firefuse.log` Open log start figuring out what went wrong
 * `ls -l /dev/firefuse`
+* `rm version-xxx` where xxx is whatever 'version' files show up in the FireREST directory.  This will cause `fire/upgrade` to rebuild EVERYTHING, which will take a while.
 * `fire/web -s` Launch FireREST webserver in background for current user
 * `fire/web -r` Restart FireREST webserver
 * `fire/web -k` Kill FireREST webserver
