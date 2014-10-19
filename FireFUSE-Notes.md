@@ -9,12 +9,12 @@ This page is really just a collection of notes on the internals of FUSE and Fire
 * Good FUSE examples: SSHFS (C with few comments), YoutubeFS (python), dedupfs, GlusterFS
 
 ### Useful commands while running, maintaining, and troubleshooting FireFUSE:
-* `fire/config -d` stops fuse and restarts it
 * `ps -ef | grep node` show all node.js processes
 * `ps -ef | grep raspistill` show all raspistill processes
 * `sudo fusermount -u /dev/firefuse`
 * `sudo lsof /dev/firefuse` will show you any programs that are currently have files open in FIREFUSE.  Use this if you get a "Device or resource busy" error when trying to run the `fusermount -u /dev/firefuse` above.  NOTE: You may have to install this, as it doesn't come stock with Debian. `sudo apt-get install lsof` should install it.
 * `sudo kill -9  pid-of-raspistill`
+* `sudo nano /var/log/firefuse.log` Open log start figuring out what went wrong
 * `ls -l /dev/firefuse`
 * `fire/web -s` Launch FireREST webserver in background for current user
 * `fire/web -r` Restart FireREST webserver
