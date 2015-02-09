@@ -1,7 +1,7 @@
 #### Build
 1. [Build FirePiCam](../../FirePiCam/wiki/Build-FirePiCam)
 1. `git clone git://github.com/firepick1/FireFUSE ~/FireFUSE; cd ~/FireFUSE`
-1. `time sudo ./build` _build FireFuse_
+1. `time ./build` _build FireFuse_
 1. `sudo reboot` _mount FireFuse on reboot as /dev/firefuse_
 1. `cat /dev/firefuse/status` _test it!_
 
